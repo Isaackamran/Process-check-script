@@ -1,0 +1,33 @@
+# Risklist for linux_check.sh (Git Bash compatible)
+# One keyword per line – matched against process name
+
+# Network / remote tools
+ssh
+nc
+netcat
+ncat
+socat
+
+# Shells
+bash
+sh
+
+# Scripting runtimes
+python
+perl
+ruby
+php
+
+# Windows / cross-platform tools
+powershell
+pwsh
+
+# Offensive tooling (if present)
+meterpreter
+mimikatz
+evilwinrm
+
+# Other suspicious tools
+curl
+wget
+ftp

@@ -1,0 +1,155 @@
+{
+  "processes": [
+    "(x86)\Microsoft\EdgeWebView\Application\143.0.3650.139\msedgewebview2.exe"
+,
+    "linux_check.sh"
+,
+    "/usr/bin/awk"
+,
+    "/usr/bin/bash"
+,
+    "/usr/bin/ps"
+,
+    "/usr/bin/sort"
+,
+    "C:\Users\isaac\.vscode\extensions\ms-python.python-2026.0.0-win32-x64\python-env-tools\bin\pet.exe"
+,
+    "C:\Users\isaac\AppData\Local\RuneLite\RuneLite.exe"
+,
+    "C:\Users\isaac\AppData\Local\Temp\is-8GO4R.tmp\CodeSetup-stable-94e8ae2b28cb5cc932b86e1070569c4463565c37.tmp"
+,
+    "C:\Users\isaac\AppData\Local\Temp\vscode-stable-user-x64\CodeSetup-stable-94e8ae2b28cb5cc932b86e1070569c4463565c37.exe"
+,
+    "C:\Windows\explorer.exe"
+,
+    "C:\Windows\ImmersiveControlPanel\SystemSettings.exe"
+,
+    "C:\Windows\System32\AggregatorHost.exe"
+,
+    "C:\Windows\System32\ApplicationFrameHost.exe"
+,
+    "C:\Windows\System32\audiodg.exe"
+,
+    "C:\Windows\System32\conhost.exe"
+,
+    "C:\Windows\System32\csrss.exe"
+,
+    "C:\Windows\System32\ctfmon.exe"
+,
+    "C:\Windows\System32\DriverStore\FileRepository\nvle.inf_amd64_95d23c473c9f810d\Display.NvContainer\NVDisplay.Container.exe"
+,
+    "C:\Windows\System32\DriverStore\FileRepository\realtekservice.inf_amd64_c2fa179f72a88c18\RtkAudUService64.exe"
+,
+    "C:\Windows\System32\dwm.exe"
+,
+    "C:\Windows\System32\fontdrvhost.exe"
+,
+    "C:\Windows\System32\GigabyteUpdateService.exe"
+,
+    "C:\Windows\System32\LsaIso.exe"
+,
+    "C:\Windows\System32\lsass.exe"
+,
+    "C:\Windows\System32\NgcIso.exe"
+,
+    "C:\Windows\System32\RuntimeBroker.exe"
+,
+    "C:\Windows\System32\SearchIndexer.exe"
+,
+    "C:\Windows\System32\SecurityHealthService.exe"
+,
+    "C:\Windows\System32\SecurityHealthSystray.exe"
+,
+    "C:\Windows\System32\services.exe"
+,
+    "C:\Windows\System32\ShellHost.exe"
+,
+    "C:\Windows\System32\sihost.exe"
+,
+    "C:\Windows\System32\smss.exe"
+,
+    "C:\Windows\System32\spoolsv.exe"
+,
+    "C:\Windows\System32\svchost.exe"
+,
+    "C:\Windows\System32\taskhostw.exe"
+,
+    "C:\Windows\System32\vmcompute.exe"
+,
+    "C:\Windows\System32\vmms.exe"
+,
+    "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe"
+,
+    "C:\Windows\System32\wininit.exe"
+,
+    "C:\Windows\System32\winlogon.exe"
+,
+    "C:\Windows\System32\WUDFHost.exe"
+,
+    "C:\Windows\SystemApps\Microsoft.LockApp_cw5n1h2txyewy\LockApp.exe"
+,
+    "C:\Windows\SystemApps\Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy\StartMenuExperienceHost.exe"
+,
+    "C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\AppActions.exe"
+,
+    "C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\SearchHost.exe"
+,
+    "C:\Windows\SystemApps\ShellExperienceHost_cw5n1h2txyewy\ShellExperienceHost.exe"
+,
+    "C:\Windows\UUS\amd64\WaaSMedicAgent.exe"
+,
+    "Code\Code.exe"
+,
+    "Defender\Platform\4.18.25110.6-0\MpDefenderCoreService.exe"
+,
+    "Defender\Platform\4.18.25110.6-0\MsMpEng.exe"
+,
+    "Defender\Platform\4.18.25110.6-0\NisSrv.exe"
+,
+    "Files\Git\bin\bash.exe"
+,
+    "Files\Git\usr\bin\bash.exe"
+,
+    "Files\Proton\VPN\v4.3.11\ProtonVPN.Client.exe"
+,
+    "Files\Proton\VPN\v4.3.11\ProtonVPNService.exe"
+,
+    "Files\Razer\razer_elevation_service\razer_elevation_service.exe"
+,
+    "Files\Razer\RazerAppEngine\app-4.0.563\CommonDLL\RzEngineMon.exe"
+,
+    "Files\Razer\RazerAppEngine\app-4.0.563\RazerAppEngine.exe"
+,
+    "Files\ShareX\ShareX.exe"
+,
+    "Files\WindowsApps\AppleInc.iTunes_12139.1.59021.0_x64__nzyj5cx40ttqa\AMDS64\AppleMobileDeviceProcess.exe"
+,
+    "Files\WindowsApps\Microsoft.StartExperiencesApp_1.195.0.0_x64__8wekyb3d8bbwe\MicrosoftStartFeedProvider\MicrosoftStartFeedProvider.exe"
+,
+    "Files\WindowsApps\Microsoft.WidgetsPlatformRuntime_1.6.14.0_x64__8wekyb3d8bbwe\WidgetService\WidgetService.exe"
+,
+    "Files\WindowsApps\Microsoft.YourPhone_1.25112.36.0_x64__8wekyb3d8bbwe\PhoneExperienceHost.exe"
+,
+    "Files\WindowsApps\MicrosoftWindows.Client.WebExperience_525.31002.150.0_x64__cw5n1h2txyewy\WidgetBoard.exe"
+,
+    "Files\WindowsApps\MSTeams_25332.1210.4188.1171_x64__8wekyb3d8bbwe\ms-teams.exe"
+,
+    "Firefox\crashhelper.exe"
+,
+    "Firefox\firefox.exe"
+,
+    "Launcher\JagexLauncher.exe"
+,
+    "MemCompression"
+,
+    "Registry"
+,
+    "Services\GMS3\GameManagerService3.exe"
+,
+    "System"
+
+  ],
+  "risk_matches": [
+
+  ]
+}
